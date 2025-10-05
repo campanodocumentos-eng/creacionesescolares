@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Infografía FODA Escolar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+      font-size: 28px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    .foda-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .card {
+      padding: 25px;
+      border-radius: 16px;
+      color: white;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .fortalezas { background: #2E8B57; }
+    .debilidades { background: #FF6F61; }
+    .oportunidades { background: #FFD700; color: #2c3e50; }
+    .amenazas { background: #6A5ACD; }
+
+    .card h2 {
+      margin-bottom: 16px;
+      font-size: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card ul {
+      list-style: none;
+      padding-left: 10px;
+    }
+    .card li {
+      margin-bottom: 12px;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+    .card li::before {
+      content: "•";
+      color: white;
+      font-weight: bold;
+      display: inline-block;
+      width: 1.2em;
+      font-size: 20px;
+    }
+    .oportunidades li::before {
+      color: #2c3e50;
+    }
+
+    @media (max-width: 768px) {
+      .foda-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Infografía: Diagnóstico Escolar – Convivencia y Ciudadanía</h1>
+    <div class="foda-grid">
+      <div class="card fortalezas">
+        <h2>🟢 Fortalezas</h2>
+        <ul>
+          <li>Alta motivación de los docentes por trabajar temas de convivencia.</li>
+          <li>Existencia de gobierno escolar (Personero y Contralor).</li>
+          <li>Apoyo de los padres de familia al desarrollo de actividades cívicas.</li>
+          <li>Identidad y ADN comunitario sólido y apego a las tradiciones culturales locales.</li>
+        </ul>
+      </div>
+      <div class="card debilidades">
+        <h2>🔴 Debilidades</h2>
+        <ul>
+          <li>Baja apropiación en forma masiva de los estudiantes sobre sus derechos y deberes.</li>
+          <li>Limitada participación estudiantil en decisiones institucionales.</li>
+          <li>Mal uso en el acceso a internet y TICs.</li>
+          <li>Falta de formación específica en competencias ciudadanas para docentes.</li>
+        </ul>
+      </div>
+      <div class="card oportunidades">
+        <h2>💛 Oportunidades</h2>
+        <ul>
+          <li>Alianzas con organizaciones campesinas y líderes comunales.</li>
+          <li>Posibilidad de integrar saberes tradicionales al currículo.</li>
+          <li>Apoyo de la Secretaría de Educación Municipal.</li>
+          <li>Creación de radio comunitaria para difusión.</li>
+        </ul>
+      </div>
+      <div class="card amenazas">
+        <h2>⚫ Amenazas</h2>
+        <ul>
+          <li>Deserción escolar por diversidad de factores.</li>
+          <li>Influencia negativa de medios y redes sociales sin filtro.</li>
+          <li>Desinterés de algunos padres por la vida escolar.</li>
+          <li>Estigmatización de la política por corrupción percibida.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
